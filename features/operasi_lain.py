@@ -1,7 +1,7 @@
-def perkalian(a, b):
-    return a * b
+def perkalian(angka1, angka2):
+    return angka1 * angka2
 
-def pembagian(a, b):
-    if b == 0:
+def pembagian(angka1, angka2):
+    if angka2 == 0:
         return "Error!"
-    return a / b
+    return angka1 / angka2
