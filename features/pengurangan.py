@@ -1,11 +1,8 @@
-
 def kurang(a: float, b: float) -> float:
-    """Mengembalikan hasil pengurangan a dikurangi b."""
     return a - b
 
 
 def jalankan_pengurangan() -> None:
-    """Menjalankan fitur pengurangan secara interaktif di terminal."""
     print("\n=== Fitur Pengurangan ===")
     try:
         a = float(input("Masukkan angka pertama: "))
