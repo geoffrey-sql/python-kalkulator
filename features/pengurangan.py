@@ -1,2 +1,2 @@
-def kurang(a: float, b: float) -> float:
+def pengurangan(a: float, b: float) -> float:
     return a - b
