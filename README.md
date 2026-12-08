@@ -1,7 +1,8 @@
 # python-kalkulator
 Simple Python Calculator - Group Collaboration Project
-@Timothy S 
+
 #Fitur Utama
+
 Python Calculator memiliki beberapa fitur utama
 yang digunakan untuk melakukan operasi aritmatika dasar.
 
