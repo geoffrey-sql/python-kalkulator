@@ -1,13 +1,13 @@
-# python-kalkulator
+# python calculator
 Simple Python Calculator - Group Collaboration Project
 
-# Pendahuluan
+## Pendahuluan
 
 Python Calculator merupakan aplikasi kalkulator sederhana
 yang dikembangkan menggunakan bahasa pemrograman Python
 sebagai proyek kolaborasi kelompok. Proyek ini dibuat untuk membantu pengguna melakukan perhitungan aritmatika dasar dengan mudah melalui program Python. Proyek ini juga dikembangkan melalui kerja sama seluruh anggota kelompok dengan menerapkan konsep modular programming.
 
-#Fitur Utama
+## Fitur Utama
 
 Python Calculator memiliki beberapa fitur utama
 yang digunakan untuk melakukan operasi aritmatika dasar.
@@ -30,11 +30,11 @@ yang digunakan untuk melakukan operasi aritmatika dasar.
    sehingga pengguna dapat memilih perhitungan
    yang ingin dilakukan.
 
-Panduan Instalasi
+## Panduan Instalasi
 
 Ikuti langkah-langkah berikut untuk mendapatkan dan menyiapkan Python Calculator.
 
-Persyaratan
+### Persyaratan
 
 Sebelum melakukan instalasi, pastikan komputer telah memiliki:
 
@@ -69,7 +69,7 @@ Panduan Menjalankan Program
 
 Setelah proses instalasi selesai, ikuti langkah berikut untuk menjalankan Python Calculator.
 
-Langkah Menjalankan
+Langkah Menjalankan:
 
 Buka terminal atau Command Prompt.
 
