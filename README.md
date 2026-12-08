@@ -129,3 +129,14 @@ flowchart TD
 6. Hasil perhitungan ditampilkan.
 7. Program kembali ke menu utama.
 8. Jika pengguna memilih menu keluar, program berakhir.
+
+## Kontributor
+
+Proyek Python Calculator dikembangkan melalui kolaborasi seluruh anggota kelompok dengan pembagian tugas dan tanggung jawab sebagai berikut.
+
+| No. | Nama Anggota | NIM | Akun GitHub | Peran |
+|---|---|---|---|---|
+| 1 | Geoffrey Constantin Marthen Watung | 260211060119 | [geoffrey-sql](https://github.com/geoffrey-sql) | Project Maintainer |
+| 2 | Pascal Theophilus Faith Neyland | 260211060041 | [wek-kr](https://github.com/wek-kr) | Contributor |
+| 3 | Maldini Zefanya Lalenoh | 260211060076 | [Zeff877](https://github.com/Zeff877) | Contributor |
+| 4 | Timothy Christian Sandy | 260211060047 | [Davist12](https://github.com/Davist12) | Contributor |
