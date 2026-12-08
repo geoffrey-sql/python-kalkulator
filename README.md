@@ -5,7 +5,7 @@ Simple Python Calculator - Group Collaboration Project
 
 Python Calculator merupakan aplikasi kalkulator sederhana
 yang dikembangkan menggunakan bahasa pemrograman Python
-sebagai proyek kolaborasi kelompok. Proyek ini dibuat untuk membantu pengguna melakukan perhitungan aritmatika dasar dengan mudah melalui program Python.
+sebagai proyek kolaborasi kelompok. Proyek ini dibuat untuk membantu pengguna melakukan perhitungan aritmatika dasar dengan mudah melalui program Python. Proyek ini juga dikembangkan melalui kerja sama seluruh anggota kelompok dengan menerapkan konsep modular programming.
 
 #Fitur Utama
 
