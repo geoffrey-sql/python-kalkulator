@@ -44,7 +44,7 @@ Git yang sudah terinstal.
 
 Koneksi internet untuk mengunduh repository.
 
-Langkah Instalasi
+### Langkah Instalasi
 
 Buka terminal atau Command Prompt.
 
@@ -60,16 +60,16 @@ Pastikan file dan folder proyek sudah tersedia, termasuk main.py dan folder feat
 
 Setelah seluruh persiapan selesai, program siap dijalankan.
 
-Dependensi
+### Dependensi
 
 Python Calculator menggunakan fitur bawaan Python sehingga tidak memerlukan instalasi library tambahan.
 
 
-Panduan Menjalankan Program
+## Panduan Menjalankan Program
 
 Setelah proses instalasi selesai, ikuti langkah berikut untuk menjalankan Python Calculator.
 
-Langkah Menjalankan:
+### Langkah Menjalankan:
 
 Buka terminal atau Command Prompt.
 
@@ -87,7 +87,7 @@ Masukkan dua angka sesuai instruksi program.
 
 Program akan menampilkan hasil perhitungan.
 
-Menghentikan Program
+### Menghentikan Program
 
 Untuk mengakhiri program, pilih menu Keluar (5) pada menu utama kalkulator.
 
