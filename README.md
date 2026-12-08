@@ -1,7 +1,7 @@
 # python-kalkulator
 Simple Python Calculator - Group Collaboration Project
 
-## Pendahuluan
+# Pendahuluan
 
 Python Calculator merupakan aplikasi kalkulator sederhana
 yang dikembangkan menggunakan bahasa pemrograman Python
