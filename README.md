@@ -23,3 +23,37 @@ yang digunakan untuk melakukan operasi aritmatika dasar.
    Menyediakan pilihan operasi melalui menu
    sehingga pengguna dapat memilih perhitungan
    yang ingin dilakukan.
+
+Panduan Instalasi
+
+Ikuti langkah-langkah berikut untuk mendapatkan dan menyiapkan Python Calculator.
+
+Persyaratan
+
+Sebelum melakukan instalasi, pastikan komputer telah memiliki:
+
+Python 3 yang sudah terinstal.
+
+Git yang sudah terinstal.
+
+Koneksi internet untuk mengunduh repository.
+
+Langkah Instalasi
+
+Buka terminal atau Command Prompt.
+
+Clone repository menggunakan perintah berikut:
+
+git clone https://github.com/geoffrey-sql/python-kalkulator.git
+
+Masuk ke direktori proyek:
+
+cd python-kalkulator
+
+Pastikan file dan folder proyek sudah tersedia, termasuk main.py dan folder features.
+
+Setelah seluruh persiapan selesai, program siap dijalankan.
+
+Dependensi
+
+Python Calculator menggunakan fitur bawaan Python sehingga tidak memerlukan instalasi library tambahan.
